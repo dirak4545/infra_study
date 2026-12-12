@@ -1,0 +1,24 @@
+# Terraform이 받아 둔 provider 바이너리. 커밋하지 않는다.
+.terraform/
+
+# state에는 리소스 ID와 비밀값이 들어갈 수 있다.
+*.tfstate
+*.tfstate.*
+
+crash.log
+crash.*.log
+
+# 실제 값은 terraform.tfvars에 두고, 예제 파일만 남긴다.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+.terraformrc
+terraform.rc
+
+*.tfplan
