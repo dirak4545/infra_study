@@ -4,12 +4,12 @@
 # 나중에 S3로 옮길 때 아래 주석을 풀고, 버킷을 만든 뒤
 # terraform init -migrate-state 를 실행한다.
 #
-# terraform {
-#   backend "s3" {
-#     bucket       = "kolas-rag-tfstate"
-#     key          = "prod/terraform.tfstate"
-#     region       = "ap-southeast-2"
-#     encrypt      = true
-#     use_lockfile = true
-#   }
-# }
+terraform {
+  backend "s3" {
+    bucket       = "kolas-rag-tfstate-d7e409512ea24514d508e43c11"
+    key          = "prod/terraform.tfstate"
+    region       = "ap-southeast-2"
+    encrypt      = true
+    use_lockfile = true
+  }
+}

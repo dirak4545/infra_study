@@ -3,6 +3,9 @@
 
 module "network" {
   source = "./modules/network"
+
+  name_prefix = local.name_prefix
+  aws_region  = var.aws_region
 }
 
 module "security" {
