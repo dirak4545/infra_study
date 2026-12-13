@@ -1,6 +1,6 @@
 # 2. 보안 그룹
 
-상태: 아직 시작 전.
+상태: 진행 중. 개념을 읽은 뒤 [손코딩: 보안 그룹 체인](01-손코딩.md)을 따라 한다.
 
 코드가 들어갈 곳: [`terraform/modules/security`](../../terraform/modules/security/main.tf)
 

@@ -17,3 +17,18 @@ output "private_subnet_ids" {
   description = "프라이빗 서브넷 ID 목록"
   value       = module.network.private_subnet_ids
 }
+
+output "alb_sg_id" {
+  description = "ALB 보안 그룹 ID 목록"
+  value       = module.security.alb-sg-id
+}
+
+output "ec2_sg_id" {
+  description = "EC2 보안 그룹 ID 목록"
+  value       = module.security.ec2-sg-id
+}
+
+output "rds_sg_id" {
+  description = "RDS 보안 그룹 ID 목록"
+  value       = module.security.rds-sg-id
+}
