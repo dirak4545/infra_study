@@ -17,6 +17,10 @@ module "security" {
 
 module "data" {
   source = "./modules/data"
+
+  name_prefix        = local.name_prefix
+  private_subnet_ids = module.network.private_subnet_ids
+  rds_sg_id          = module.security.rds-sg-id
 }
 
 module "compute" {

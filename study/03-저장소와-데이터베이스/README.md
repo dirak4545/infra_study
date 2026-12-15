@@ -1,6 +1,6 @@
 # 3. 저장소와 데이터베이스
 
-상태: 아직 시작 전.
+상태: 손코딩 가이드 준비됨. [손코딩: 저장소와 DB](01-손코딩.md)를 따라 한다.
 
 코드가 들어갈 곳: [`terraform/modules/data`](../../terraform/modules/data/main.tf)
 

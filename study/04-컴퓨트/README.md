@@ -1,6 +1,6 @@
 # 4. 컴퓨트
 
-상태: 아직 시작 전.
+상태: 손코딩 가이드 준비됨. [손코딩: 컴퓨트](01-손코딩.md)를 따라 한다. 더미 앱은 [`dummy-app/`](../../dummy-app)에 있다.
 
 코드가 들어갈 곳: [`terraform/modules/compute`](../../terraform/modules/compute/main.tf)
 

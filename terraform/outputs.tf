@@ -32,3 +32,11 @@ output "rds_sg_id" {
   description = "RDS 보안 그룹 ID 목록"
   value       = module.security.rds-sg-id
 }
+
+output "db_endpoint" {
+  value = module.data.db_endpoint
+}
+
+output "ecr_repository_url" {
+  value = module.data.aws_ecr_repository_url
+}
